@@ -14869,7 +14869,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -14891,7 +14891,7 @@
 				)
 			)
 		)
-		(property "Description" "100kΩ 62.5mW 50V Thick Film Resistor ±100ppm/℃ ±1% 0402 Chip Resistor - Surface Mount RoHS"
+		(property "Description" "100kΩ 50mW ±1% 0201 Thick Film Resistor"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -14913,7 +14913,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60491"
+		(property "LCSC" "C106224"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -14924,7 +14924,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-07100KL"
+		(property "MPN" "RC0201FR-07100KL"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -14935,18 +14935,7 @@
 				)
 			)
 		)
-		(property "Price" "0.0004"
-			(at 146.05 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
+		(property "Package" "0201"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
